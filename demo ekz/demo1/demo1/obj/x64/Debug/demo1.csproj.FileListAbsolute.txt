@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\bin\x64\Debug\Demo.mdb
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\bin\x64\Debug\demo1.exe.config
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\bin\x64\Debug\demo1.exe
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\bin\x64\Debug\demo1.pdb
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.Form1.resources
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.Form2.resources
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.Properties.Resources.resources
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.exe
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.pdb
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.Form3.resources
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.Form4.resources
+C:\Users\Admin\Desktop\мисик\demo ekz\demo1\demo1\obj\x64\Debug\demo1.Form5.resources
